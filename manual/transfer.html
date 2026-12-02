@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<title>วิธีโอนของระหว่างสาขา</title>
+<style>
+:root{--tea:#5B2A19;--milk:#F3E6D3;--pearl:#2B1A10;--matcha:#5E7D3A;--paper:#FFFBF5;--line:#E4D3BC;--soft:#7A5A42}
+*{box-sizing:border-box}
+body{margin:0;background:var(--milk);color:var(--pearl);font-family:"Sarabun",system-ui,sans-serif;font-size:17px;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:16px 16px 40px}
+h1,h2,h3{font-family:"Mitr",sans-serif;font-weight:500;color:var(--tea);line-height:1.25}
+h1{font-size:24px;margin:4px 0 4px}
+a.back{display:inline-block;margin:2px 0 10px;color:var(--tea);font:500 16px "Mitr",sans-serif;text-decoration:none}
+.upd{color:var(--soft);font-size:14px;margin:0 0 12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 16px 8px;margin:0 0 10px}
+.card h3{margin:0 0 4px;font-size:19px;display:flex;gap:8px;align-items:center}
+a{color:inherit}
+.card ul{margin:0;padding-left:20px} .card li{margin:2px 0} b{color:var(--tea)}
+.pill{display:inline-block;min-width:34px;text-align:center;border-radius:8px;padding:0 6px;font-weight:700;color:#241A14}
+.pt{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:4px 0 8px}
+.pt div{border:1px solid var(--line);border-radius:10px;text-align:center;padding:4px 0;font-size:14px;line-height:1.35}
+.pt b{display:block;font-size:16px} .pt span{color:var(--soft)}
+@media (max-width:420px){.pt{grid-template-columns:repeat(3,1fr)}}
+.note{background:#FFF4D6;border:1px solid #E9CF83;border-radius:14px;padding:10px 14px;font-size:15px;margin:0 0 14px}
+.btn{display:flex;align-items:center;gap:14px;background:var(--paper);border:2px solid var(--line);border-left:8px solid var(--tea);border-radius:16px;padding:12px 16px;margin:0 0 10px;color:inherit;text-decoration:none;min-height:66px}
+.btn.full{border-left-color:var(--matcha)}
+.btn .i{font-size:26px;flex:0 0 36px;text-align:center}
+.btn .t{font:500 18px "Mitr",sans-serif;display:block} .btn .d{font-size:14px;color:var(--soft);display:block}
+/* เนื้อหาคู่มือฉบับเต็ม (แปลงจาก Word) */
+.doc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;overflow-wrap:anywhere}
+.doc table{width:100%;border-collapse:collapse;margin:8px 0;font-size:15.5px}
+.doc td,.doc th{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+.doc th{background:var(--milk)}
+.doc col{width:auto!important}
+.doc blockquote{margin:4px 0 8px;padding:0 0 0 10px;border-left:3px solid var(--line)}
+.doc p{margin:4px 0}
+.doc img{max-width:100%;height:auto}
+.scroll{overflow-x:auto}
+
+
+.step{display:flex;gap:10px;margin:6px 0}
+.step .n{flex:0 0 26px;height:26px;border-radius:50%;color:#fff;font-weight:700;text-align:center;line-height:26px;font-size:15px}
+.out .n{background:#c0392b}.out h3{color:#c0392b}
+.in .n{background:#2e7d32}.in h3{color:#2e7d32}
+.req .n{background:#1565c0}.req h3{color:#1565c0}
+.k{background:#ffe7a3;border-radius:6px;padding:0 5px;font-weight:700;color:var(--pearl)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 12px;font:500 15px "Mitr",sans-serif}
+.flow span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 10px}
+.sm{font-size:14px;color:var(--soft)}
+</style></head><body><main>
+<a class=back href="index.html">‹ คู่มือพนักงาน</a>
+<h1>🚚 วิธีโอนของระหว่างสาขา</h1><p class=upd>แอปสต๊อก · อัปเดต 2 ธ.ค. 69</p>
+<div class=note>ของออกจากสาขาไหน คนสาขานั้นบันทึก <b>“ส่ง”</b> · ของไปถึงสาขาไหน คนสาขานั้นตรวจแล้วกด <b>“รับ”</b> · ทำในแอปทุกครั้ง ห้ามส่งของโดยไม่บันทึก</div>
+<div class=flow><span>① ต้นทาง กด “ส่ง”</span>➜<span>② ขนของไป</span>➜<span>③ ปลายทาง ตรวจของ กด “รับ”</span></div>
+
+<div class="card out"><h3>① สาขาที่ส่งของออก</h3>
+<div class=step><span class=n>1</span><span>เข้าแอปสต๊อก เลือก<b>สาขาตัวเอง</b> (สาขาที่ของอยู่) ใส่ PIN</span></div>
+<div class=step><span class=n>2</span><span>กดปุ่ม <span class=k>🚚 ส่งของไปสาขา</span></span></div>
+<div class=step><span class=n>3</span><span>กดเลือก<b>สาขาปลายทาง</b> 1 สาขา ดูให้ขึ้น ✅ ต้นทาง ➜ ปลายทาง ถูกต้อง</span></div>
+<div class=step><span class=n>4</span><span>ใส่จำนวนของที่ส่ง <b>ตามหน่วยนับ</b>ในแอป (ถุง / ขวด / ห่อ)</span></div>
+<div class=step><span class=n>5</span><span>กด <span class=k>บันทึก</span> แล้วส่งของไปได้เลย</span></div>
+<div class=step><span class=n>!</span><span>ส่งหลายสาขา ให้บันทึก<b>แยกทีละสาขา</b></span></div>
+</div>
+
+<div class="card in"><h3>③ สาขาที่รับของ</h3>
+<div class=step><span class=n>1</span><span>เข้าแอปสต๊อก เลือก<b>สาขาตัวเอง</b> ใส่ PIN</span></div>
+<div class=step><span class=n>2</span><span>หน้าแรกจะมีปุ่มสีม่วง <span class=k>📥 มีของส่งมารอรับ</span> กดเข้าไป<br><span class=sm>ถ้าไม่เห็น กด 🔄 เช็คของที่สาขาอื่นส่งมา</span></span></div>
+<div class=step><span class=n>3</span><span><b>ตรวจของจริงทีละรายการ</b> นับให้ครบก่อน</span></div>
+<div class=step><span class=n>4</span><span>ได้ไม่ครบ / เสียหาย → <b>แก้ตัวเลขเป็นจำนวนที่ได้จริง</b></span></div>
+<div class=step><span class=n>5</span><span>กด <span class=k>ยืนยันรับ</span> · ของจะเข้าสต๊อกสาขาเราตอนกดรับเท่านั้น</span></div>
+</div>
+
+<div class="card req"><h3>ผู้จัดการ: เบิกของจากบ่อสร้าง (ใบเบิก)</h3>
+<div class=step><span class=n>1</span><span>เข้าแบบ <b>เจ้าของ / ผู้จัดการ</b> → แดชบอร์ด → กด <span class=k>📦 ใบเบิก</span></span></div>
+<div class=step><span class=n>2</span><span>แอปคิดจำนวนให้แต่ละสาขา (ขั้นต่ำ − ของที่มี) เป็นจำนวนเต็ม · แก้ตัวเลขได้ · ใส่ 0 = ไม่เบิก</span></div>
+<div class=step><span class=n>3</span><span>กด <span class=k>✅ สร้างใบเบิก</span> → กด <span class=k>💬 ส่งเข้า LINE</span> ให้บ่อสร้างจัดของตามรายการ</span></div>
+<div class=step><span class=n>4</span><span>ใบเบิก = บันทึก “ส่ง” ให้แล้ว บ่อสร้าง<b>ไม่ต้องกดส่งซ้ำ</b> · สาขาปลายทางทำข้อ ③ ตามปกติ</span></div>
+</div>
+
+<div class=card><h3>📌 กติกา</h3><ul>
+<li>บันทึก<b>ก่อนของออกจากร้าน</b> หรือทันทีที่ส่ง · ห้ามส่งก่อนแล้วมาบันทึกทีหลัง</li>
+<li>คนรับต้อง<b>นับของจริงก่อนกดรับ</b> · ห้ามกดรับแทนสาขาอื่น · ห้ามกดรับก่อนของมาถึง</li>
+<li>ได้ของไม่ตรง ให้แก้เป็นตัวเลขจริง ระบบจะขึ้น “รับไม่ตรง” ให้เจ้าของร้านเห็น · ถ่ายรูปแจ้งในกลุ่ม LINE ด้วย</li>
+<li>ส่งผิดสาขา / ใส่จำนวนผิด แจ้งเดือนหรือเจ้าของร้านทันที อย่าแก้เอง</li>
+<li>แอปใช้ไม่ได้ ให้จดลงกระดาษไว้ก่อน (วันที่ · จากสาขา · ไปสาขา · รายการ · จำนวน · ผู้ส่ง · ผู้รับ) แล้วกรอกเข้าแอปทีหลัง</li>
+</ul></div>
+</main></body></html>
